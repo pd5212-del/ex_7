@@ -1,0 +1,9 @@
+  226  touch dane.txt
+  227  echo "Bioinformatyka to interdyscyplinarna dziedzina nauki." > dane.txt
+  228  echo "Bioinformatyka łączy informatykę i biologię." >> dane.txt
+  229  echo "W bioinformatyce analiza danych biologicznych odgrywa kluczową rolę." >> dane.txt
+  230  echo "To jest komentarz, który nie będzie usunięty." >> dane.txt
+  231  sed 's/Bioinformatyka/Informatyka/g' dane.txt
+  232  sed '/komentarz/d' dane.txt
+  233  sed -n '1,3p' dane.txt
+  234  sed -i 'a/e' dane.txt
